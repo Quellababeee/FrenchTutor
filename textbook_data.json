@@ -1,0 +1,3157 @@
+{
+  "source": "新大学法语1（第三版）",
+  "extracted_at": "2026-05-25",
+  "total_lessons": 10,
+  "total_vocabulary": 457,
+  "total_grammar_points": 14,
+  "vocabulary": [
+    {
+      "word": "comment",
+      "pos": "adv.",
+      "meaning": "怎样 ， 如 何",
+      "ipa": "komä",
+      "_page": 1
+    },
+    {
+      "word": "bonjour",
+      "pos": "n.m.",
+      "meaning": "日 安 ， 早 安",
+      "ipa": "b5zur",
+      "_page": 1
+    },
+    {
+      "word": "madame",
+      "pos": "n.f.",
+      "meaning": "夫人 ， 太 太",
+      "ipa": "madam",
+      "_page": 1
+    },
+    {
+      "word": "monsieur",
+      "pos": "n.m.",
+      "meaning": "先生",
+      "ipa": "maesjo",
+      "_page": 1
+    },
+    {
+      "word": "très",
+      "pos": "adv.",
+      "meaning": "很 ， 非 常",
+      "ipa": "tre",
+      "_page": 1
+    },
+    {
+      "word": "vous",
+      "pos": "pron.",
+      "meaning": "pers. 您 ， 你 们",
+      "ipa": "vu",
+      "_page": 1
+    },
+    {
+      "word": "moi",
+      "pos": "pron.",
+      "meaning": "pers. 我",
+      "ipa": "mwa",
+      "_page": 1
+    },
+    {
+      "word": "salut",
+      "pos": "n.m.",
+      "meaning": "致意 ; 你 好 ; 再 见",
+      "ipa": "saly",
+      "_page": 1
+    },
+    {
+      "word": "voilà",
+      "pos": "prép.",
+      "meaning": "这 是 ; 那 是",
+      "ipa": "vwala",
+      "_page": 1
+    },
+    {
+      "word": "qui",
+      "pos": "pron.",
+      "meaning": "interr. 谁",
+      "ipa": "ki",
+      "_page": 1
+    },
+    {
+      "word": "ce",
+      "pos": "pron.",
+      "meaning": "dém. 这 ， 那 ; 这 个 ， 那 个",
+      "ipa": "so",
+      "_page": 1
+    },
+    {
+      "word": "je",
+      "pos": "pron.",
+      "meaning": "pers. 我",
+      "ipa": "39",
+      "_page": 1
+    },
+    {
+      "word": "te",
+      "pos": "pron.",
+      "meaning": "pers. 你",
+      "ipa": "ta",
+      "_page": 1
+    },
+    {
+      "word": "présenter",
+      "pos": "v.",
+      "meaning": "f. 介绍",
+      "ipa": "prezäte",
+      "_page": 1
+    },
+    {
+      "word": "elle",
+      "pos": "pron.",
+      "meaning": "pers. 她",
+      "ipa": "el",
+      "_page": 1
+    },
+    {
+      "word": "ingénieur",
+      "pos": "n.m.",
+      "meaning": "工程 师",
+      "ipa": "ëgenjoer",
+      "_page": 1
+    },
+    {
+      "word": "enchanté, e",
+      "pos": "adj.",
+      "meaning": "非常 高 兴 的",
+      "ipa": "âfäte",
+      "_page": 1
+    },
+    {
+      "word": "professeur",
+      "pos": "n.m.",
+      "meaning": "教师 ; 教授",
+      "ipa": "profesær",
+      "_page": 1
+    },
+    {
+      "word": "prof",
+      "pos": "n.",
+      "meaning": "( professeur 的 缩写 形式 )",
+      "ipa": "prof",
+      "_page": 1
+    },
+    {
+      "word": "déjà",
+      "pos": "adv.",
+      "meaning": "已 经",
+      "ipa": "deza",
+      "_page": 1
+    },
+    {
+      "word": "oui",
+      "pos": "adv.",
+      "meaning": "是 ， 是 的",
+      "ipa": "wi",
+      "_page": 1
+    },
+    {
+      "word": "nous",
+      "pos": "pron.",
+      "meaning": "pers. 我 们",
+      "ipa": "nu",
+      "_page": 1
+    },
+    {
+      "word": "rue",
+      "pos": "n.f.",
+      "meaning": "街 ， 马 路",
+      "ipa": "ry",
+      "_page": 1
+    },
+    {
+      "word": "dimanche",
+      "pos": "n.m.",
+      "meaning": "星期 日 manger [mâge] v.t./ui. 吃 ， 吃 饭",
+      "ipa": "dim",
+      "_page": 1
+    },
+    {
+      "word": "allô",
+      "pos": "interj.",
+      "meaning": "喂 ( 电话 用 语 ) avec [avek] prép. 和 …… 一 起 ; 和 ， 与",
+      "ipa": "alo",
+      "_page": 1
+    },
+    {
+      "word": "être",
+      "pos": "conj.",
+      "meaning": "可 是 ， 但 是",
+      "ipa": "etr",
+      "_page": 1
+    },
+    {
+      "word": "on",
+      "pos": "pron.",
+      "meaning": "indéf. 人 们 cours [kur] n.m. 课 ， 课 程",
+      "ipa": "5",
+      "_page": 1
+    },
+    {
+      "word": "cinéma",
+      "pos": "n.m.",
+      "meaning": "FE bon, bonne [b5, bon] adj. 好 的",
+      "ipa": "sinema",
+      "_page": 1
+    },
+    {
+      "word": "alors",
+      "pos": "adv.",
+      "meaning": "那么 ; 当时 autre [otr adj.indéf. 另外 的 ， 其 他 的",
+      "ipa": "alor",
+      "_page": 1
+    },
+    {
+      "word": "heure",
+      "pos": "n.f.",
+      "meaning": "小 时 ， 钟 点 pron.indéf. 其 他 人 ， 其 他 事物",
+      "ipa": "cer",
+      "_page": 1
+    },
+    {
+      "word": "devant",
+      "pos": "prép.",
+      "meaning": "在 …… 前 面 fois [fwa] n.f. 次 ， 回",
+      "ipa": "dovä",
+      "_page": 1
+    },
+    {
+      "word": "quelle",
+      "pos": "adj.",
+      "meaning": "interr. 什么 样 的 demi, e [domi] adj. 一 半 的",
+      "ipa": "kel",
+      "_page": 1
+    },
+    {
+      "word": "en",
+      "pos": "prép.",
+      "meaning": "在 ……: ( 指 地 点 , 时 间 , 状态 ) ne... pas [no-pa] adu. 不 ， 没 有",
+      "ipa": "à",
+      "_page": 1
+    },
+    {
+      "word": "retard",
+      "pos": "n.m.",
+      "meaning": "1R&| grave [grav] adj. 严重 的 ; 严肃 的",
+      "ipa": "retar",
+      "_page": 1
+    },
+    {
+      "word": "peu",
+      "pos": "n.m.",
+      "meaning": "请 原谅 ， 对 不 起",
+      "ipa": "pol adv. 少 ， 不 多 pardon [pardô",
+      "_page": 1
+    },
+    {
+      "word": "vite",
+      "pos": "n.f.",
+      "meaning": "注意 ， 小 心",
+      "ipa": "vit",
+      "_page": 1
+    },
+    {
+      "word": "avenue",
+      "pos": "n.f.",
+      "meaning": "林 荫 大 道 premier, ère [promje, er] adj. 第 一 的",
+      "ipa": "avny",
+      "_page": 1
+    },
+    {
+      "word": "de",
+      "pos": "prép.",
+      "meaning": "+++ 的 (表示 从 属 关系 ) 10 GAP",
+      "ipa": "do",
+      "_page": 1
+    },
+    {
+      "word": "excuser",
+      "pos": "adj.",
+      "meaning": "左 的 ， 左 边 的",
+      "ipa": "ekskyze",
+      "_page": 1
+    },
+    {
+      "word": "place",
+      "pos": "n.f.",
+      "meaning": "广场 ;地方 fie, EU)",
+      "ipa": "plas",
+      "_page": 1
+    },
+    {
+      "word": "aller",
+      "pos": "adv.",
+      "meaning": "很 ， 非 常",
+      "ipa": "ale",
+      "_page": 1
+    },
+    {
+      "word": "tout",
+      "pos": "adj.",
+      "meaning": "全 部 的 ici lisi] adv. 这儿， 这 里",
+      "ipa": "tu",
+      "_page": 1
+    },
+    {
+      "word": "droit",
+      "pos": "adv.",
+      "meaning": "笔直 地 ~ de 靠近",
+      "ipa": "drwa",
+      "_page": 1
+    },
+    {
+      "word": "puis",
+      "pos": "pron.",
+      "meaning": "interr 什么",
+      "ipa": "pui",
+      "_page": 1
+    },
+    {
+      "word": "droite",
+      "pos": "adj.",
+      "meaning": "右 的 ， 右 边 的 ou [u] conj. 或 者",
+      "ipa": "drwat",
+      "_page": 1
+    },
+    {
+      "word": "loin",
+      "pos": "adv.",
+      "meaning": "远 minute [minyt] n.f. à, AE",
+      "ipa": "lwë",
+      "_page": 1
+    },
+    {
+      "word": "demain",
+      "pos": "n.m.",
+      "meaning": "约会",
+      "ipa": "domë",
+      "_page": 1
+    },
+    {
+      "word": "devoir",
+      "pos": "adj.",
+      "meaning": "poss. 我 的",
+      "ipa": "dovwar",
+      "_page": 1
+    },
+    {
+      "word": "maintenant",
+      "pos": "adv.",
+      "meaning": "现在 这 ， 这 个 ; 这 些",
+      "ipa": "mëtnä",
+      "_page": 1
+    },
+    {
+      "word": "concert",
+      "pos": "n.m.",
+      "meaning": "音乐 会 après-midi [apremidi] n.m./n.finv. 下 午",
+      "ipa": "kôser",
+      "_page": 1
+    },
+    {
+      "word": "soir",
+      "pos": "n.m.",
+      "meaning": "HE aujourd’hui [ozurdui] adv. /n.m. 今天",
+      "ipa": "swar",
+      "_page": 1
+    },
+    {
+      "word": "vouloir",
+      "pos": "adj.",
+      "meaning": "忙 的",
+      "ipa": "vulwar",
+      "_page": 1
+    },
+    {
+      "word": "chinois, e",
+      "pos": "adj.",
+      "meaning": "中 国 的 ， 中 文 的",
+      "ipa": "finwa",
+      "_page": 1
+    },
+    {
+      "word": "année",
+      "pos": "n.f.",
+      "meaning": "年 ， 年 份",
+      "ipa": "ane",
+      "_page": 1
+    },
+    {
+      "word": "stage",
+      "pos": "n.m.",
+      "meaning": "培训 (期 ; 实习 (期 )",
+      "ipa": "sta",
+      "_page": 1
+    },
+    {
+      "word": "intéressant, e",
+      "pos": "adj.",
+      "meaning": "有 趣 的",
+      "ipa": "ëteresä, àt",
+      "_page": 1
+    },
+    {
+      "word": "toujours",
+      "pos": "adv.",
+      "meaning": "始终 ， 总 是",
+      "ipa": "tuzur",
+      "_page": 1
+    },
+    {
+      "word": "fac",
+      "pos": "n.f.",
+      "meaning": "学 院 ， 大 学 的 系 (facultk 的",
+      "ipa": "fak",
+      "_page": 1
+    },
+    {
+      "word": "longtemps",
+      "pos": "adv.",
+      "meaning": "长 久 地",
+      "ipa": "1l5ta",
+      "_page": 1
+    },
+    {
+      "word": "là",
+      "pos": "adv.",
+      "meaning": "这 儿 ， 那 儿",
+      "ipa": "la",
+      "_page": 1
+    },
+    {
+      "word": "ensemble",
+      "pos": "adv.",
+      "meaning": "一 起 ， 共 同",
+      "ipa": "äsäbl",
+      "_page": 1
+    },
+    {
+      "word": "ton",
+      "pos": "adj.",
+      "meaning": "poss. 你 的",
+      "ipa": "t5",
+      "_page": 1
+    },
+    {
+      "word": "portable",
+      "pos": "adj.",
+      "meaning": "FA), 手提 式 的",
+      "ipa": "portabl",
+      "_page": 1
+    },
+    {
+      "word": "bonsoir",
+      "pos": "n.m.",
+      "meaning": "晚安",
+      "ipa": "bäswar",
+      "_page": 1
+    },
+    {
+      "word": "notre",
+      "pos": "adj.",
+      "meaning": "poss. 我 们 的",
+      "ipa": "notr",
+      "_page": 1
+    },
+    {
+      "word": "hôpital",
+      "pos": "n.m.",
+      "meaning": "医院",
+      "ipa": "o(o)pital",
+      "_page": 1
+    },
+    {
+      "word": "samedi",
+      "pos": "n.m.",
+      "meaning": "星期 六",
+      "ipa": "samdi",
+      "_page": 1
+    },
+    {
+      "word": "photo",
+      "pos": "n.f.",
+      "meaning": "照片",
+      "_page": 1
+    },
+    {
+      "word": "père",
+      "pos": "n.m.",
+      "meaning": "父亲",
+      "_page": 1
+    },
+    {
+      "word": "fils",
+      "pos": "n.m.",
+      "meaning": "儿子",
+      "_page": 1
+    },
+    {
+      "word": "aîné, e",
+      "pos": "adj.",
+      "meaning": "年 长 的",
+      "_page": 1
+    },
+    {
+      "word": "tante",
+      "pos": "n.f.",
+      "meaning": "姑母 ， 姨 母",
+      "_page": 1
+    },
+    {
+      "word": "homme",
+      "pos": "n.m.",
+      "meaning": "男人 ; 人",
+      "_page": 1
+    },
+    {
+      "word": "derrière",
+      "pos": "prép.",
+      "meaning": "在 …… 后 面",
+      "_page": 1
+    },
+    {
+      "word": "cousin,e",
+      "pos": "n.",
+      "meaning": "堂 ( 表 ) 兄弟 , 堂 ( 表 ) 姐妹",
+      "_page": 1
+    },
+    {
+      "word": "marié, e",
+      "pos": "adj.",
+      "meaning": "已 婚 的",
+      "_page": 1
+    },
+    {
+      "word": "personnage",
+      "pos": "n.m.",
+      "meaning": "人物",
+      "_page": 1
+    },
+    {
+      "word": "mère",
+      "pos": "n.f.",
+      "meaning": "母亲",
+      "_page": 1
+    },
+    {
+      "word": "fille",
+      "pos": "n.f.",
+      "meaning": "女儿 ; 姑娘",
+      "_page": 1
+    },
+    {
+      "word": "grand, e",
+      "pos": "adj.",
+      "meaning": "年 长 的 ; 大 的 ; 高 大 的",
+      "_page": 1
+    },
+    {
+      "word": "grand-père",
+      "pos": "n.m.",
+      "meaning": "(pl.-s--s) (外 ) 祖父",
+      "_page": 1
+    },
+    {
+      "word": "grand-mère",
+      "pos": "n.f.",
+      "meaning": "(pl. - (s)--5) (外 ) 祖母",
+      "_page": 1
+    },
+    {
+      "word": "oncle",
+      "pos": "n.m.",
+      "meaning": "14 (44) R; Æ (hk) 父",
+      "_page": 1
+    },
+    {
+      "word": "entre",
+      "pos": "prép.",
+      "meaning": "在 …… 之 间",
+      "_page": 1
+    },
+    {
+      "word": "âge",
+      "pos": "n.m.",
+      "meaning": "年 龄",
+      "_page": 1
+    },
+    {
+      "word": "non",
+      "pos": "adv.",
+      "meaning": "不 ， 不 是 ， 没 有",
+      "_page": 1
+    },
+    {
+      "word": "encore",
+      "pos": "adv.",
+      "meaning": "还 ; 再",
+      "_page": 1
+    },
+    {
+      "word": "chien, ne",
+      "pos": "n.",
+      "meaning": "狗",
+      "_page": 1
+    },
+    {
+      "word": "grands-parents",
+      "pos": "n.m.pl.",
+      "meaning": "(9Kk) 祖父 母",
+      "_page": 1
+    },
+    {
+      "word": "sur",
+      "pos": "prép.",
+      "meaning": "在 …… 上 面",
+      "_page": 1
+    },
+    {
+      "word": "prêt, e",
+      "pos": "adj.",
+      "meaning": "准备 好 的 petit, e adj. 年 幼 的 ; 小 的 ; 矮小 的",
+      "_page": 1
+    },
+    {
+      "word": "chambre",
+      "pos": "n.f.",
+      "meaning": "房间 ;卧室 lycée n.m.",
+      "_page": 1
+    },
+    {
+      "word": "télé",
+      "pos": "n.f.",
+      "meaning": "(télévision 的 缩写 形式 ) 电视 unique adj. 唯一 的",
+      "_page": 1
+    },
+    {
+      "word": "combien",
+      "pos": "adv.",
+      "meaning": "多 少 infirmier, ère 1. 护士",
+      "_page": 1
+    },
+    {
+      "word": "république",
+      "pos": "n.f.",
+      "meaning": "共和 国",
+      "_page": 1
+    },
+    {
+      "word": "national, e",
+      "pos": "adj.",
+      "meaning": "国家 的",
+      "_page": 1
+    },
+    {
+      "word": "identité",
+      "pos": "n.f.",
+      "meaning": "身份",
+      "_page": 1
+    },
+    {
+      "word": "nationalité",
+      "pos": "n.f.",
+      "meaning": "国籍",
+      "_page": 1
+    },
+    {
+      "word": "sexe",
+      "pos": "n.m.",
+      "meaning": "性 别 |",
+      "_page": 1
+    },
+    {
+      "word": "né, e",
+      "pos": "adj.",
+      "meaning": "出 生 的",
+      "_page": 1
+    },
+    {
+      "word": "printemps",
+      "pos": "n.m.",
+      "meaning": "春季",
+      "_page": 1
+    },
+    {
+      "word": "automne",
+      "pos": "n.m.",
+      "meaning": "秋季",
+      "_page": 1
+    },
+    {
+      "word": "hiver",
+      "pos": "n.m.",
+      "meaning": "冬季",
+      "_page": 1
+    },
+    {
+      "word": "commencer",
+      "pos": "v.t.",
+      "meaning": "/ vi. 开始",
+      "_page": 1
+    },
+    {
+      "word": "mars",
+      "pos": "n.m.",
+      "meaning": "三 月",
+      "_page": 1
+    },
+    {
+      "word": "bleu, e",
+      "pos": "adj.",
+      "meaning": "蓝 色 的",
+      "_page": 1
+    },
+    {
+      "word": "soleil",
+      "pos": "n.m.",
+      "meaning": "太阳 ; 阳光",
+      "_page": 1
+    },
+    {
+      "word": "arbre",
+      "pos": "n.m.",
+      "meaning": "树 ， 树 木",
+      "_page": 1
+    },
+    {
+      "word": "feuille",
+      "pos": "n.f.",
+      "meaning": "叶子 ; 纸张",
+      "_page": 1
+    },
+    {
+      "word": "fleur",
+      "pos": "n.f.",
+      "meaning": "花",
+      "_page": 1
+    },
+    {
+      "word": "partout",
+      "pos": "adv.",
+      "meaning": "到 处",
+      "_page": 1
+    },
+    {
+      "word": "septembre",
+      "pos": "n.m.",
+      "meaning": "九 月",
+      "_page": 1
+    },
+    {
+      "word": "chaud, e",
+      "pos": "adj.",
+      "meaning": "热 的",
+      "_page": 1
+    },
+    {
+      "word": "souvent",
+      "pos": "adv.",
+      "meaning": "经 常 ， 常 常",
+      "_page": 1
+    },
+    {
+      "word": "parfois",
+      "pos": "adv.",
+      "meaning": "有 时",
+      "_page": 1
+    },
+    {
+      "word": "jour",
+      "pos": "n.m.",
+      "meaning": "天 ; 白天",
+      "_page": 1
+    },
+    {
+      "word": "nuit",
+      "pos": "n.f.",
+      "meaning": "夜 ; 夜间",
+      "_page": 1
+    },
+    {
+      "word": "pour",
+      "pos": "prép.",
+      "meaning": "为 了",
+      "_page": 1
+    },
+    {
+      "word": "période",
+      "pos": "n.f.",
+      "meaning": "期 间 ; 时 期 ; 年 代",
+      "_page": 1
+    },
+    {
+      "word": "vacances",
+      "pos": "n.f.pl.",
+      "meaning": "假期",
+      "_page": 1
+    },
+    {
+      "word": "français, e",
+      "pos": "adj.",
+      "meaning": "法 国 的 ; 法 语 的",
+      "_page": 1
+    },
+    {
+      "word": "mois",
+      "pos": "n.m.",
+      "meaning": "月",
+      "_page": 1
+    },
+    {
+      "word": "montagne",
+      "pos": "n.f.",
+      "meaning": "山 ， 山 脉",
+      "_page": 1
+    },
+    {
+      "word": "décembre",
+      "pos": "n.m.",
+      "meaning": "十 二 月",
+      "_page": 1
+    },
+    {
+      "word": "gris, e",
+      "pos": "adj.",
+      "meaning": "灰色 的",
+      "_page": 1
+    },
+    {
+      "word": "monde",
+      "pos": "n.m.",
+      "meaning": "À, MT; 世界",
+      "_page": 1
+    },
+    {
+      "word": "temps",
+      "pos": "n.m.",
+      "meaning": "时 间 ; 天 气",
+      "_page": 1
+    },
+    {
+      "word": "froid, e",
+      "pos": "adj.",
+      "meaning": "冷 的",
+      "_page": 1
+    },
+    {
+      "word": "certain, e",
+      "pos": "adj.",
+      "meaning": "某 些 ; 肯定 的 ; 确定 的",
+      "_page": 1
+    },
+    {
+      "word": "feu",
+      "pos": "n.m.",
+      "meaning": "火",
+      "_page": 1
+    },
+    {
+      "word": "dès",
+      "pos": "prép.",
+      "meaning": "从 ……: 起",
+      "_page": 1
+    },
+    {
+      "word": "préparer",
+      "pos": "v.t.",
+      "meaning": "准备",
+      "_page": 1
+    },
+    {
+      "word": "Noël",
+      "pos": "n.m.",
+      "meaning": "圣诞 节",
+      "_page": 1
+    },
+    {
+      "word": "nouvelles",
+      "pos": "adj.",
+      "meaning": "新 的",
+      "_page": 1
+    },
+    {
+      "word": "mardi",
+      "pos": "n.m.",
+      "meaning": "星期 二 dire ut. 说 ， 讲",
+      "_page": 1
+    },
+    {
+      "word": "date",
+      "pos": "n.f.",
+      "meaning": "日 期 gentil, le adj. AHSA)",
+      "_page": 1
+    },
+    {
+      "word": "octobre",
+      "pos": "n.m.",
+      "meaning": "十 月 France n.f. 法 国",
+      "_page": 1
+    },
+    {
+      "word": "anniversaire",
+      "pos": "n.m.",
+      "meaning": "生日 ， 周 年 agréable adj. 舒适 的 ， 愉 快 的",
+      "_page": 1
+    },
+    {
+      "word": "quand",
+      "pos": "adv.",
+      "meaning": "何 时 ， 什 么 时 候 plage n.f HE, HR",
+      "_page": 1
+    },
+    {
+      "word": "pourquoi",
+      "pos": "adv.",
+      "meaning": "为 什么 enfant n. 儿童， 孩子",
+      "_page": 1
+    },
+    {
+      "word": "poser",
+      "pos": "v.t.",
+      "meaning": "提 出; 放 content, e adj. 高 兴 的 ， 满 意 的",
+      "_page": 1
+    },
+    {
+      "word": "question",
+      "pos": "n.f.",
+      "meaning": "问题 surtout adv. 特别 ， 尤 其",
+      "_page": 1
+    },
+    {
+      "word": "météo",
+      "pos": "n.f.",
+      "meaning": "( météorologie 的 缩写 )",
+      "_page": 1
+    },
+    {
+      "word": "connu, e",
+      "pos": "adj.",
+      "meaning": "著名 的 ; 熟悉 的 fruit n.m. 水 果",
+      "_page": 1
+    },
+    {
+      "word": "déjeuner",
+      "pos": "n.m.",
+      "meaning": "午餐 yaourt n.m. 酸奶",
+      "_page": 1
+    },
+    {
+      "word": "café",
+      "pos": "n.m.",
+      "meaning": "咖啡 ;咖啡 馆 parisien, ne adj. 巴黎 的",
+      "_page": 1
+    },
+    {
+      "word": "lait",
+      "pos": "n.m.",
+      "meaning": "牛奶 ， 奶 P-n. 巴黎 人",
+      "_page": 1
+    },
+    {
+      "word": "pain",
+      "pos": "n.m.",
+      "meaning": "面包 assez adv. 足够 地 ， 相 当地",
+      "_page": 1
+    },
+    {
+      "word": "céréale",
+      "pos": "n.f.",
+      "meaning": "粮食",
+      "_page": 1
+    },
+    {
+      "word": "chez",
+      "pos": "prép.",
+      "meaning": "在 …… 家 里 ; HR",
+      "_page": 1
+    },
+    {
+      "word": "restaurant",
+      "pos": "n.m.",
+      "meaning": "饭店 ， 食 堂",
+      "_page": 1
+    },
+    {
+      "word": "bureau",
+      "pos": "n.m.",
+      "meaning": "办公室 ; AVR",
+      "_page": 1
+    },
+    {
+      "word": "sandwich",
+      "pos": "n.m.",
+      "meaning": "三 明治 .",
+      "_page": 1
+    },
+    {
+      "word": "tasse",
+      "pos": "n.f.",
+      "meaning": "(HAL) 杯子 ; 一 杯 的 量",
+      "_page": 1
+    },
+    {
+      "word": "campagne",
+      "pos": "n.f.",
+      "meaning": "农村",
+      "_page": 1
+    },
+    {
+      "word": "repas",
+      "pos": "n.m.",
+      "meaning": "饮食 ; 餐",
+      "_page": 1
+    },
+    {
+      "word": "journée",
+      "pos": "n.",
+      "meaning": "f 一 天 ， 白 昼",
+      "_page": 1
+    },
+    {
+      "word": "viande",
+      "pos": "n.f.",
+      "meaning": "肉 ， 肉 类",
+      "_page": 1
+    },
+    {
+      "word": "légumes",
+      "pos": "n.m.pl.",
+      "meaning": "蔬菜",
+      "_page": 1
+    },
+    {
+      "word": "fromage",
+      "pos": "n.m.",
+      "meaning": "干酪， 奶酪",
+      "_page": 1
+    },
+    {
+      "word": "dessert",
+      "pos": "n.m.",
+      "meaning": "餐 后 甜点",
+      "_page": 1
+    },
+    {
+      "word": "eau",
+      "pos": "n.f.",
+      "meaning": "水",
+      "_page": 1
+    },
+    {
+      "word": "vin",
+      "pos": "n.m.",
+      "meaning": "葡萄 酒",
+      "_page": 1
+    },
+    {
+      "word": "bière",
+      "pos": "n.f.",
+      "meaning": "啤酒",
+      "_page": 1
+    },
+    {
+      "word": "dîner",
+      "pos": "n.m.",
+      "meaning": "晚饭",
+      "_page": 1
+    },
+    {
+      "word": "soupe",
+      "pos": "n.f.",
+      "meaning": "浓 汤",
+      "_page": 1
+    },
+    {
+      "word": "table",
+      "pos": "n.f.",
+      "meaning": "餐桌 ; 桌子",
+      "_page": 1
+    },
+    {
+      "word": "chose",
+      "pos": "n.f.",
+      "meaning": "事情 ; 事物 ， 东 西",
+      "_page": 1
+    },
+    {
+      "word": "plaisir",
+      "pos": "n.m.",
+      "meaning": "高 兴 ， 愉 快",
+      "_page": 1
+    },
+    {
+      "word": "adresse",
+      "pos": "n.f.",
+      "meaning": "地 址",
+      "_page": 1
+    },
+    {
+      "word": "certainement",
+      "pos": "adv.",
+      "meaning": "一 定 ， 当 然",
+      "_page": 1
+    },
+    {
+      "word": "plusieurs",
+      "pos": "adj.",
+      "meaning": "indéfpl. 几 个 ， 好 几 个",
+      "_page": 1
+    },
+    {
+      "word": "moment",
+      "pos": "n.m.",
+      "meaning": "片刻 ， 一 会 儿 ; 时 刻",
+      "_page": 1
+    },
+    {
+      "word": "tomate",
+      "pos": "n.f.",
+      "meaning": "西红柿",
+      "_page": 1
+    },
+    {
+      "word": "délicieux, se",
+      "pos": "adj.",
+      "meaning": "美味 的 ;精致 的",
+      "_page": 1
+    },
+    {
+      "word": "poulet",
+      "pos": "n.m.",
+      "meaning": "鸡肉 ; 小 鸡",
+      "_page": 1
+    },
+    {
+      "word": "poisson",
+      "pos": "n.m.",
+      "meaning": "鱼",
+      "_page": 1
+    },
+    {
+      "word": "menu",
+      "pos": "n.m.",
+      "meaning": "菜单 frite n.f. F8",
+      "_page": 1
+    },
+    {
+      "word": "moule",
+      "pos": "n.f.",
+      "meaning": "贻 贝 ， 淡 菜",
+      "_page": 1
+    },
+    {
+      "word": "calme",
+      "pos": "adj.",
+      "meaning": "安静 的 ， 平 静 的",
+      "_page": 1
+    },
+    {
+      "word": "falloir",
+      "pos": "v.",
+      "meaning": "impers. 需要 ， 应 该 ， 必 须",
+      "_page": 1
+    },
+    {
+      "word": "envie",
+      "pos": "n.f.",
+      "meaning": "愿望 ; 羡慕",
+      "_page": 1
+    },
+    {
+      "word": "maman",
+      "pos": "n.f.",
+      "meaning": "妈妈",
+      "_page": 1
+    },
+    {
+      "word": "baguette",
+      "pos": "n.f.",
+      "meaning": "棍子 面包 ; /ME",
+      "_page": 1
+    },
+    {
+      "word": "même",
+      "pos": "adj.",
+      "meaning": "相同 的 ， 同 样 的",
+      "_page": 1
+    },
+    {
+      "word": "morceau",
+      "pos": "n.m.",
+      "meaning": "块 ， 片 ， 段",
+      "_page": 1
+    },
+    {
+      "word": "beurre",
+      "pos": "n.m.",
+      "meaning": "黄油 ， 奶 油",
+      "_page": 1
+    },
+    {
+      "word": "confiture",
+      "pos": "n.f.",
+      "meaning": "果酱",
+      "_page": 1
+    },
+    {
+      "word": "bol",
+      "pos": "n.m.",
+      "meaning": "碗 ; 一 碗 之 量",
+      "_page": 1
+    },
+    {
+      "word": "chocolat",
+      "pos": "n.m.",
+      "meaning": "巧克力 饮料 ， 巧 克 力",
+      "_page": 1
+    },
+    {
+      "word": "après",
+      "pos": "prép.",
+      "meaning": "在 …… 之 后",
+      "_page": 1
+    },
+    {
+      "word": "livre",
+      "pos": "n.m.",
+      "meaning": "书 ， 书 籍",
+      "_page": 1
+    },
+    {
+      "word": "crayon",
+      "pos": "n.m.",
+      "meaning": "铅笔",
+      "_page": 1
+    },
+    {
+      "word": "stylo",
+      "pos": "n.m.",
+      "meaning": "自来水 笔",
+      "_page": 1
+    },
+    {
+      "word": "cartable",
+      "pos": "n.m.",
+      "meaning": "(#ÆH)) 双肩 背包",
+      "_page": 1
+    },
+    {
+      "word": "sous",
+      "pos": "prép.",
+      "meaning": "在 …… 下 面",
+      "_page": 1
+    },
+    {
+      "word": "direction",
+      "pos": "n.f.",
+      "meaning": "方向",
+      "_page": 1
+    },
+    {
+      "word": "arrêt",
+      "pos": "n.m.",
+      "meaning": "公共 汽车 站 ; 停",
+      "_page": 1
+    },
+    {
+      "word": "car",
+      "pos": "conj.",
+      "meaning": "因为",
+      "_page": 1
+    },
+    {
+      "word": "élève",
+      "pos": "n.",
+      "meaning": "学 生",
+      "_page": 1
+    },
+    {
+      "word": "maître, esse",
+      "pos": "n.",
+      "meaning": "(小 学 ) 教师 ; 主人",
+      "_page": 1
+    },
+    {
+      "word": "copain, copine",
+      "pos": "n.",
+      "meaning": "伙伴",
+      "_page": 1
+    },
+    {
+      "word": "classe",
+      "pos": "n.f.",
+      "meaning": "班级 ; 教室 ; 课",
+      "_page": 1
+    },
+    {
+      "word": "bibliothèque",
+      "pos": "n.f.",
+      "meaning": "图 书馆 ; 书 橱 histoire n.f. 历史; 故事",
+      "_page": 1
+    },
+    {
+      "word": "anglais",
+      "pos": "n.m.",
+      "meaning": "英语 réussir vi. 有 成 就",
+      "_page": 1
+    },
+    {
+      "word": "biologie",
+      "pos": "n.f.",
+      "meaning": "生物 学",
+      "_page": 1
+    },
+    {
+      "word": "lettre",
+      "pos": "n.f.",
+      "meaning": "信 ; 字母 savoir ut. A; 会",
+      "_page": 1
+    },
+    {
+      "word": "ancien, ne",
+      "pos": "adj.",
+      "meaning": "古老 的 ;从 前 的 rester vi. 留 下 ， 停 留",
+      "_page": 1
+    },
+    {
+      "word": "appartement",
+      "pos": "n.m.",
+      "meaning": "套房 ， 单 元 房 pendant prép. 在 …… 期 间",
+      "_page": 1
+    },
+    {
+      "word": "salon",
+      "pos": "n.m.",
+      "meaning": "客厅 sourire vi. / n.m. FR",
+      "_page": 1
+    },
+    {
+      "word": "tour",
+      "pos": "n.f.",
+      "meaning": "钟楼 ; 塔 centre n.m. 中心",
+      "_page": 1
+    },
+    {
+      "word": "audiovisuel, le",
+      "pos": "adj.",
+      "meaning": "视听 的",
+      "_page": 1
+    },
+    {
+      "word": "lecture",
+      "pos": "n.f.",
+      "meaning": "阅览， 阅读， 朗读",
+      "_page": 1
+    },
+    {
+      "word": "boutique",
+      "pos": "n.f.",
+      "meaning": "商店 ， 店 铺",
+      "_page": 1
+    },
+    {
+      "word": "souvenir",
+      "pos": "n.m.",
+      "meaning": "纪念 品 ; 回忆",
+      "_page": 1
+    },
+    {
+      "word": "cadeau",
+      "pos": "n.m.",
+      "meaning": "礼物",
+      "_page": 1
+    },
+    {
+      "word": "hier",
+      "pos": "adv.",
+      "meaning": "In.m. 昨天",
+      "_page": 1
+    },
+    {
+      "word": "château",
+      "pos": "n.m.",
+      "meaning": "宫殿 ; 城堡",
+      "_page": 1
+    },
+    {
+      "word": "promenade",
+      "pos": "n.f.",
+      "meaning": "散步",
+      "_page": 1
+    },
+    {
+      "word": "long, gue",
+      "pos": "adj.",
+      "meaning": "长 的",
+      "_page": 1
+    },
+    {
+      "word": "bouquiniste",
+      "pos": "n.",
+      "meaning": "旧书 商",
+      "_page": 1
+    },
+    {
+      "word": "haut, e",
+      "pos": "adj.",
+      "meaning": "高 的 ， 高 处 的",
+      "_page": 1
+    },
+    {
+      "word": "course",
+      "pos": "n.f.",
+      "meaning": "跑 ， 奔 跑 ; 竞赛",
+      "_page": 1
+    },
+    {
+      "word": "cher, ère",
+      "pos": "adj.",
+      "meaning": "昂贵 的 ; 亲爱 的",
+      "_page": 1
+    },
+    {
+      "word": "heureux, se",
+      "pos": "adj.",
+      "meaning": "幸福 的",
+      "_page": 1
+    },
+    {
+      "word": "voyage",
+      "pos": "n.m.",
+      "meaning": "旅游 ， 旅 行",
+      "_page": 1
+    },
+    {
+      "word": "touristique",
+      "pos": "adj.",
+      "meaning": "旅 游 的",
+      "_page": 1
+    },
+    {
+      "word": "carte",
+      "pos": "n.f.",
+      "meaning": "证件; 卡片",
+      "_page": 1
+    },
+    {
+      "word": "lecteur, trice",
+      "pos": "n.",
+      "meaning": "读者 ， 阅 读者",
+      "_page": 1
+    },
+    {
+      "word": "médiathèque",
+      "pos": "n.f.",
+      "meaning": "多 媒体 馆",
+      "_page": 1
+    },
+    {
+      "word": "prénom",
+      "pos": "n.m.",
+      "meaning": "名 字",
+      "_page": 1
+    },
+    {
+      "word": "passant",
+      "pos": "n.",
+      "meaning": "路 人 ， 行 人",
+      "_page": 1
+    },
+    {
+      "word": "village",
+      "pos": "n.m.",
+      "meaning": "村 庄 ， 乡 村",
+      "_page": 1
+    },
+    {
+      "word": "nièce",
+      "pos": "n.f.",
+      "meaning": "侄女 ， 外 血 女",
+      "_page": 1
+    },
+    {
+      "word": "commercial, e",
+      "pos": "adj.",
+      "meaning": "商业 的 ， 贸 易 的",
+      "_page": 1
+    },
+    {
+      "word": "si",
+      "pos": "adv.",
+      "meaning": "如 此 地",
+      "_page": 1
+    },
+    {
+      "word": "magasin",
+      "pos": "n.m.",
+      "meaning": "商店 ， 店 铺",
+      "_page": 1
+    },
+    {
+      "word": "étonné, e",
+      "pos": "adj.",
+      "meaning": "惊讶 的",
+      "_page": 1
+    },
+    {
+      "word": "boulangerie",
+      "pos": "n.f.",
+      "meaning": "面包 店",
+      "_page": 1
+    },
+    {
+      "word": "pâtisserie",
+      "pos": "n.f.",
+      "meaning": "糕点 店 ; 糕点",
+      "_page": 1
+    },
+    {
+      "word": "pharmacie",
+      "pos": "n.f.",
+      "meaning": "药房",
+      "_page": 1
+    },
+    {
+      "word": "fleuriste",
+      "pos": "n.",
+      "meaning": "花 店 ; 花 匠",
+      "_page": 1
+    },
+    {
+      "word": "coiffure",
+      "pos": "n.f.",
+      "meaning": "ER; 发 型",
+      "_page": 1
+    },
+    {
+      "word": "supermarché",
+      "pos": "n.m.",
+      "meaning": "超级 市 场",
+      "_page": 1
+    },
+    {
+      "word": "épicerie",
+      "pos": "n.f.",
+      "meaning": "食品 杂货 店",
+      "_page": 1
+    },
+    {
+      "word": "tabac",
+      "pos": "n.m.",
+      "meaning": "烟 ; 烟草",
+      "ipa": "taba",
+      "_page": 1
+    },
+    {
+      "word": "voisin, e",
+      "pos": "adj.",
+      "meaning": "邻近 的 ; 接近 的",
+      "_page": 1
+    },
+    {
+      "word": "journal",
+      "pos": "n.m.",
+      "meaning": "报纸 ; Hit",
+      "_page": 1
+    },
+    {
+      "word": "commerçant",
+      "pos": "n.",
+      "meaning": "商人",
+      "_page": 1
+    },
+    {
+      "word": "alentours",
+      "pos": "n.m.pl.",
+      "meaning": "近郊 ， 周 围",
+      "_page": 1
+    },
+    {
+      "word": "pratique",
+      "pos": "adj.",
+      "meaning": "方便 的 ， 实 用 的",
+      "_page": 1
+    },
+    {
+      "word": "vers",
+      "pos": "prép.",
+      "meaning": "向 ， 朝 ; 将 近",
+      "_page": 1
+    },
+    {
+      "word": "rayon",
+      "pos": "n.m.",
+      "meaning": "柜台 ; 光线",
+      "_page": 1
+    },
+    {
+      "word": "ensuite",
+      "pos": "adv.",
+      "meaning": "然后 ， 后 来",
+      "_page": 1
+    },
+    {
+      "word": "produit",
+      "pos": "n.m.",
+      "meaning": "产品 ; 物产",
+      "_page": 1
+    },
+    {
+      "word": "laitier, ère",
+      "pos": "adj.",
+      "meaning": "乳品 的 ; 产 奶 的",
+      "_page": 1
+    },
+    {
+      "word": "gâteau",
+      "pos": "n.m.",
+      "meaning": "蛋糕， 糕点",
+      "_page": 1
+    },
+    {
+      "word": "sortie",
+      "pos": "n.f.",
+      "meaning": "出 口 ; 离开",
+      "_page": 1
+    },
+    {
+      "word": "tranquille",
+      "pos": "adj.",
+      "meaning": "安静 的 ; 平静 的",
+      "_page": 1
+    },
+    {
+      "word": "fraise",
+      "pos": "n.f.",
+      "meaning": "草莓 nm. 红色",
+      "_page": 1
+    },
+    {
+      "word": "pomme",
+      "pos": "n.f.",
+      "meaning": "苹果 euro n.m. BRIE",
+      "_page": 1
+    },
+    {
+      "word": "billet",
+      "pos": "n.m.",
+      "meaning": "钞票 ; 票 ， 门 票 jaune adj. 黄色 的",
+      "_page": 1
+    },
+    {
+      "word": "monnaie",
+      "pos": "n.f.",
+      "meaning": "零钱 ; 硬币 coton n.m. 棉花 ; 棉布",
+      "_page": 1
+    },
+    {
+      "word": "pantalon",
+      "pos": "n.m.",
+      "meaning": "长 裤 sacn.m. 袋 ， 包",
+      "_page": 1
+    },
+    {
+      "word": "chemise",
+      "pos": "n.f.",
+      "meaning": "男 ( 式 ) 衬衫 mainn.f. 手",
+      "_page": 1
+    },
+    {
+      "word": "couleur",
+      "pos": "n.f.",
+      "meaning": "颜色 article n.m. 物品 ; 文章",
+      "_page": 1
+    },
+    {
+      "word": "noir, e",
+      "pos": "adj.",
+      "meaning": "黑 的 ， 黑 色 的 | . caisse n.f. 付款 处 ， 出 纳 处",
+      "_page": 1
+    },
+    {
+      "word": "blanc, che",
+      "pos": "adj.",
+      "meaning": "白 的 ， 白 色 的",
+      "_page": 1
+    },
+    {
+      "word": "ticket",
+      "pos": "n.",
+      "meaning": "m. 票据 ÉPLELELLILILILLILILLLILLILILILLLL. LIL. LI...",
+      "_page": 1
+    },
+    {
+      "word": "remboursement",
+      "pos": "n.m.",
+      "meaning": "退换 ; 退 款 ; 报销 BIENTÔT",
+      "_page": 1
+    },
+    {
+      "word": "cabinet",
+      "pos": "n.m.",
+      "meaning": "诊所 ; 小 房间",
+      "_page": 1
+    },
+    {
+      "word": "médical",
+      "pos": "adj.",
+      "meaning": "医疗 的 ， 医 学 的",
+      "_page": 1
+    },
+    {
+      "word": "mauvais, e",
+      "pos": "adj.",
+      "meaning": "坏 的",
+      "_page": 1
+    },
+    {
+      "word": "tête",
+      "pos": "n.f.",
+      "meaning": "头 ， 脑 袋",
+      "_page": 1
+    },
+    {
+      "word": "aussitôt",
+      "pos": "adv.",
+      "meaning": "立即 ， 立 刻",
+      "_page": 1
+    },
+    {
+      "word": "chéri, e",
+      "pos": "adj.",
+      "meaning": "亲爱 的",
+      "_page": 1
+    },
+    {
+      "word": "thermomètre",
+      "pos": "n.m.",
+      "meaning": "温度 计",
+      "_page": 1
+    },
+    {
+      "word": "docteur",
+      "pos": "n.m.",
+      "meaning": "医生 ， 大 夫 ; 博士",
+      "_page": 1
+    },
+    {
+      "word": "langue",
+      "pos": "n.f.",
+      "meaning": "舌头 ; 语言",
+      "_page": 1
+    },
+    {
+      "word": "écouter",
+      "pos": "v.t.",
+      "meaning": "听",
+      "_page": 1
+    },
+    {
+      "word": "poumon",
+      "pos": "n.m.",
+      "meaning": "肺",
+      "_page": 1
+    },
+    {
+      "word": "violent, e",
+      "pos": "adj.",
+      "meaning": "强烈 的 ; 猛烈 的",
+      "_page": 1
+    },
+    {
+      "word": "rapidement",
+      "pos": "adv.",
+      "meaning": "迅速 地",
+      "_page": 1
+    },
+    {
+      "word": "reposer",
+      "pos": "v.t.",
+      "meaning": "再 放 回",
+      "_page": 1
+    },
+    {
+      "word": "oreille",
+      "pos": "n.f.",
+      "meaning": "耳 ， 耳 条",
+      "_page": 1
+    },
+    {
+      "word": "ventre",
+      "pos": "n.m.",
+      "meaning": "肚子 ， 腹",
+      "_page": 1
+    },
+    {
+      "word": "seulement",
+      "pos": "adv.",
+      "meaning": "H, 仅仅， 才",
+      "_page": 1
+    },
+    {
+      "word": "ordonnance",
+      "pos": "n.f.",
+      "meaning": "药方 ， 处 方",
+      "_page": 1
+    },
+    {
+      "word": "trop",
+      "pos": "adv.",
+      "meaning": "太 ， 过 于",
+      "_page": 1
+    },
+    {
+      "word": "médicament",
+      "pos": "n.m.",
+      "meaning": "药物 ， 药 剂",
+      "_page": 1
+    },
+    {
+      "word": "quelqu'un, e",
+      "pos": "pron.",
+      "meaning": "indéf. 某 一 个 ; 某 人",
+      "_page": 1
+    },
+    {
+      "word": "par",
+      "pos": "prép.",
+      "meaning": "每 ; 经 过 ; 从",
+      "_page": 1
+    },
+    {
+      "word": "avant",
+      "pos": "prép.",
+      "meaning": "在 …… 之 前",
+      "_page": 1
+    },
+    {
+      "word": "sport",
+      "pos": "n.m.",
+      "meaning": "体育 运动",
+      "_page": 1
+    },
+    {
+      "word": "jambe",
+      "pos": "n.f.",
+      "meaning": "腿 ， 下 肢 veste nf. 上 衣 ， 上 装",
+      "_page": 1
+    },
+    {
+      "word": "pneumonie",
+      "pos": "n.f.",
+      "meaning": "肺炎",
+      "_page": 1
+    },
+    {
+      "word": "climat",
+      "pos": "n.m.",
+      "meaning": "气候",
+      "_page": 1
+    },
+    {
+      "word": "second, e",
+      "pos": "adj.",
+      "meaning": "第 二 autant adv. 同样 多 ; 一 样",
+      "_page": 1
+    },
+    {
+      "word": "mondial, e",
+      "pos": "adj.",
+      "meaning": "世界 的 laisser ut. 让 ， 留",
+      "_page": 1
+    },
+    {
+      "word": "domaine",
+      "pos": "n.m.",
+      "meaning": "领域 ， 范 围 malgré prép. 尽管 ， 虽 然",
+      "_page": 1
+    },
+    {
+      "word": "normal, e",
+      "pos": "adj.",
+      "meaning": "正常 的 diplôme n.m. 文凭; 证 书",
+      "_page": 1
+    },
+    {
+      "word": "sans",
+      "pos": "prép.",
+      "meaning": "没有 ， 无 ， 不",
+      "_page": 1
+    },
+    {
+      "word": "métro",
+      "pos": "n.m.",
+      "meaning": "地铁",
+      "_page": 1
+    },
+    {
+      "word": "possible",
+      "pos": "adj.",
+      "meaning": "可 能 的",
+      "_page": 1
+    },
+    {
+      "word": "licence",
+      "pos": "n.f.",
+      "meaning": "学 士 学 位",
+      "_page": 1
+    },
+    {
+      "word": "déplacement",
+      "pos": "n.m.",
+      "meaning": "出 差 ; 走动 ; 移动",
+      "_page": 1
+    },
+    {
+      "word": "bas, basse",
+      "pos": "adj.",
+      "meaning": "低 的 ， 矮 的",
+      "_page": 1
+    },
+    {
+      "word": "mieux",
+      "pos": "adj.",
+      "meaning": "更 好 的",
+      "_page": 1
+    },
+    {
+      "word": "facile",
+      "pos": "adj.",
+      "meaning": "容易 的",
+      "_page": 1
+    },
+    {
+      "word": "simplement",
+      "pos": "adv.",
+      "meaning": "简单 地",
+      "_page": 1
+    },
+    {
+      "word": "linge",
+      "pos": "n.m.",
+      "meaning": "内 衣 ; 日 用 棉 麻 布 制品",
+      "_page": 1
+    },
+    {
+      "word": "fatigué, e",
+      "pos": "adj.",
+      "meaning": "疲劳 的 ， 劳 标的",
+      "_page": 1
+    },
+    {
+      "word": "chômage",
+      "pos": "n.m.",
+      "meaning": "失业 vrai, e adj. 真实 的 ， 真 正 的",
+      "_page": 1
+    },
+    {
+      "word": "dernier, ère",
+      "pos": "adj.",
+      "meaning": "最 后 的 ; 最 新 的 ; 最 近 的 ordinateur n.m. 计算机",
+      "_page": 1
+    },
+    {
+      "word": "boulot",
+      "pos": "n.m.",
+      "meaning": "( 俗 ) 工作 ， 活 儿 exactement adu. 确切 地",
+      "_page": 1
+    },
+    {
+      "word": "train",
+      "pos": "n.m.",
+      "meaning": "KE bord n.m. 边 ， 边 缘",
+      "_page": 1
+    },
+    {
+      "word": "patron,ne",
+      "pos": "n.",
+      "meaning": "老板 problème n.m. 问题",
+      "_page": 1
+    },
+    {
+      "word": "jeune",
+      "pos": "adj.",
+      "meaning": "年 青 的 ， 年 轻 的 recevoir ut. 收 到 ;接待",
+      "_page": 1
+    },
+    {
+      "word": "technicien, ne",
+      "pos": "n.",
+      "meaning": "技术员",
+      "_page": 1
+    },
+    {
+      "word": "d'abord",
+      "pos": "loc.",
+      "meaning": "adu. 首先 ， 第 一",
+      "_page": 1
+    },
+    {
+      "word": "d'accord",
+      "pos": "loc.",
+      "meaning": "adv. 同意",
+      "_page": 1
+    },
+    {
+      "word": "achat",
+      "pos": "n.m.",
+      "meaning": "购买",
+      "_page": 1
+    },
+    {
+      "word": "adorer",
+      "pos": "v.",
+      "meaning": "1. 热爱",
+      "_page": 1
+    },
+    {
+      "word": "ami, e",
+      "pos": "n.",
+      "meaning": "朋友",
+      "_page": 1
+    },
+    {
+      "word": "an",
+      "pos": "n.m.",
+      "meaning": "#; 年",
+      "_page": 1
+    },
+    {
+      "word": "août",
+      "pos": "n.m.",
+      "meaning": "八 月",
+      "_page": 1
+    },
+    {
+      "word": "s'-",
+      "pos": "v.",
+      "meaning": "pr 名 叫",
+      "_page": 1
+    },
+    {
+      "word": "article",
+      "pos": "n.m.",
+      "meaning": "物品 ; 文章",
+      "_page": 1
+    },
+    {
+      "word": "assez",
+      "pos": "adv.",
+      "meaning": "足够 地 ， 相 当地",
+      "_page": 1
+    },
+    {
+      "word": "aujourd'hui",
+      "pos": "adv.",
+      "meaning": "/n.m. 今天",
+      "_page": 1
+    },
+    {
+      "word": "aussi",
+      "pos": "adv.",
+      "meaning": "同样 ， 也",
+      "_page": 1
+    },
+    {
+      "word": "autant",
+      "pos": "adv.",
+      "meaning": "同样 多 ; 一 样",
+      "_page": 1
+    },
+    {
+      "word": "autre",
+      "pos": "adj.",
+      "meaning": "indéf. 另外 的 ， 其 他 的",
+      "_page": 1
+    },
+    {
+      "word": "avec",
+      "pos": "prép.",
+      "meaning": "和 …… 一 起 ; 和 ， 与",
+      "_page": 1
+    },
+    {
+      "word": "banlieue",
+      "pos": "n.f.",
+      "meaning": "郊区",
+      "_page": 1
+    },
+    {
+      "word": "bavarder",
+      "pos": "v.i.",
+      "meaning": "闲谈 ， 聊 天",
+      "_page": 1
+    },
+    {
+      "word": "beaucoup",
+      "pos": "adv.",
+      "meaning": "很 ， 非 常",
+      "_page": 1
+    },
+    {
+      "word": "bien",
+      "pos": "adv.",
+      "meaning": "好",
+      "_page": 1
+    },
+    {
+      "word": "bois",
+      "pos": "n.m.",
+      "meaning": "树林 ; 木材",
+      "_page": 1
+    },
+    {
+      "word": "bon, bonne",
+      "pos": "adj.",
+      "meaning": "好 的",
+      "_page": 1
+    },
+    {
+      "word": "bord",
+      "pos": "n.m.",
+      "meaning": "边 ， 边 缘",
+      "_page": 1
+    },
+    {
+      "word": "boucherie",
+      "pos": "n.f.",
+      "meaning": "肉 店",
+      "_page": 1
+    },
+    {
+      "word": "bus",
+      "pos": "n.m.",
+      "meaning": "(autobus 的 缩写 形式 ) 公共 汽车 L3",
+      "_page": 1
+    },
+    {
+      "word": "ça",
+      "pos": "pron.",
+      "meaning": "dém. 这 个 ， 那 个",
+      "_page": 1
+    },
+    {
+      "word": "cahier",
+      "pos": "n.m.",
+      "meaning": "本 子 ， 簿 子",
+      "_page": 1
+    },
+    {
+      "word": "caisse",
+      "pos": "n.f.",
+      "meaning": "付款 处 ， 出 纳 处",
+      "_page": 1
+    },
+    {
+      "word": "centre",
+      "pos": "n.m.",
+      "meaning": "中 心",
+      "_page": 1
+    },
+    {
+      "word": "châtaigne",
+      "pos": "n.f.",
+      "meaning": "栗子",
+      "_page": 1
+    },
+    {
+      "word": "cheminée",
+      "pos": "n.f.",
+      "meaning": "壁炉 ; 烟 锻",
+      "_page": 1
+    },
+    {
+      "word": "Chine",
+      "pos": "n.f.",
+      "meaning": "中 国",
+      "_page": 1
+    },
+    {
+      "word": "ciel",
+      "pos": "n.m.",
+      "meaning": "天 空",
+      "_page": 1
+    },
+    {
+      "word": "comme",
+      "pos": "conj.",
+      "meaning": "如 同 ， 像",
+      "_page": 1
+    },
+    {
+      "word": "content, e",
+      "pos": "adj.",
+      "meaning": "高 兴 的 ， 满 意 的",
+      "_page": 1
+    },
+    {
+      "word": "coton",
+      "pos": "n.m.",
+      "meaning": "棉花 ; 棉布",
+      "_page": 1
+    },
+    {
+      "word": "courage",
+      "pos": "n.m.",
+      "meaning": "勇气",
+      "_page": 1
+    },
+    {
+      "word": "croissant",
+      "pos": "n.m.",
+      "meaning": "羊角 面包",
+      "_page": 1
+    },
+    {
+      "word": "cuisine",
+      "pos": "n.",
+      "meaning": "f Ki; 厨房",
+      "_page": 1
+    },
+    {
+      "word": "demi, e",
+      "pos": "adj.",
+      "meaning": "一 半 的 2 vi. 吃 晚饭",
+      "_page": 1
+    },
+    {
+      "word": "depuis",
+      "pos": "prép.",
+      "meaning": "目 …… 以 来 L4 direction n.f. 方向 L8",
+      "_page": 1
+    },
+    {
+      "word": "désirer",
+      "pos": "v.",
+      "meaning": "1. 想 ， 希 望 L10 donner ut. 给 L4",
+      "_page": 1
+    },
+    {
+      "word": "difficile",
+      "pos": "adj.",
+      "meaning": "难 的 ， 困 难 的 L8 nf, A",
+      "_page": 1
+    },
+    {
+      "word": "difficulté",
+      "pos": "n.f.",
+      "meaning": "困难 JL",
+      "_page": 1
+    },
+    {
+      "word": "école",
+      "pos": "n.f.",
+      "meaning": "学 校 LI enfant n. 孩子 ， 儿 童 L6",
+      "_page": 1
+    },
+    {
+      "word": "embrasser",
+      "pos": "v.t.",
+      "meaning": "拥抱 L8 entrée n.f. AIX; HA; 西餐 头 道 菜 TA.",
+      "_page": 1
+    },
+    {
+      "word": "employé, e",
+      "pos": "n.",
+      "meaning": "职员 ， 雇 员 L5 avoir ~ de 渴望 ……",
+      "_page": 1
+    },
+    {
+      "word": "et",
+      "pos": "conj.",
+      "meaning": "Al; 而 LI",
+      "_page": 1
+    },
+    {
+      "word": "étudiant, e",
+      "pos": "n.",
+      "meaning": "大 学 生 La",
+      "_page": 1
+    },
+    {
+      "word": "euro",
+      "pos": "n.m.",
+      "meaning": "欧元 L10",
+      "_page": 1
+    },
+    {
+      "word": "exactement",
+      "pos": "adv.",
+      "meaning": "确切 地 L12",
+      "_page": 1
+    },
+    {
+      "word": "exact, e",
+      "pos": "adj.",
+      "meaning": "正确 的 ; 确切 的 L4",
+      "_page": 1
+    },
+    {
+      "word": "exposition",
+      "pos": "n.f.",
+      "meaning": "展览 ; 陈列 品 L9",
+      "_page": 1
+    },
+    {
+      "word": "face",
+      "pos": "n.f.",
+      "meaning": "脸 ， 面 部 L11",
+      "_page": 1
+    },
+    {
+      "word": "famille",
+      "pos": "n.",
+      "meaning": "f 家 庭 ， 家 L5",
+      "_page": 1
+    },
+    {
+      "word": "fête",
+      "pos": "n.",
+      "meaning": "f 节日 ; 庆祝 会 ， 聚 会 L1",
+      "_page": 1
+    },
+    {
+      "word": "février",
+      "pos": "n.m.",
+      "meaning": "二 月 L6",
+      "_page": 1
+    },
+    {
+      "word": "France",
+      "pos": "n.",
+      "meaning": "f 法 国 L6",
+      "_page": 1
+    },
+    {
+      "word": "frère",
+      "pos": "n.m.",
+      "meaning": "兄弟 L5",
+      "_page": 1
+    },
+    {
+      "word": "garçon",
+      "pos": "n.m.",
+      "meaning": "男孩 L6",
+      "_page": 1
+    },
+    {
+      "word": "gauche",
+      "pos": "adj.",
+      "meaning": "左 的 ， 左 边 的 1",
+      "_page": 1
+    },
+    {
+      "word": "gentil, le",
+      "pos": "adj.",
+      "meaning": "和 芒 可 亲 的 L6",
+      "_page": 1
+    },
+    {
+      "word": "grave",
+      "pos": "adj.",
+      "meaning": "严重 的 ; 严肃 的",
+      "_page": 1
+    },
+    {
+      "word": "grippe",
+      "pos": "n.f.",
+      "meaning": "流行 性 感冒",
+      "_page": 1
+    },
+    {
+      "word": "gros, se",
+      "pos": "adj.",
+      "meaning": "重要 的 ; 胖 的 ; 大 的",
+      "_page": 1
+    },
+    {
+      "word": "habiller",
+      "pos": "v.",
+      "meaning": "r. #2... 穿 衣",
+      "_page": 1
+    },
+    {
+      "word": "heureusement",
+      "pos": "adv.",
+      "meaning": "幸好 ， 多 亏",
+      "_page": 1
+    },
+    {
+      "word": "histoire",
+      "pos": "n.f.",
+      "meaning": "历史 ; 故事",
+      "_page": 1
+    },
+    {
+      "word": "ici",
+      "pos": "adv.",
+      "meaning": "这 儿 ， 这 里",
+      "_page": 1
+    },
+    {
+      "word": "idéal",
+      "pos": "adj.",
+      "meaning": "理想 的 ， 完 美的",
+      "_page": 1
+    },
+    {
+      "word": "il",
+      "pos": "pron.",
+      "meaning": "pers. 他 ， 它",
+      "_page": 1
+    },
+    {
+      "word": "infirmier, ère",
+      "pos": "n.",
+      "meaning": "护士",
+      "_page": 1
+    },
+    {
+      "word": "jaune",
+      "pos": "adj.",
+      "meaning": "黄色 的",
+      "_page": 1
+    },
+    {
+      "word": "laver",
+      "pos": "v.t.",
+      "meaning": "洗",
+      "_page": 1
+    },
+    {
+      "word": "libre",
+      "pos": "adj.",
+      "meaning": "有 空 的 ; 自由 的",
+      "_page": 1
+    },
+    {
+      "word": "lycée",
+      "pos": "n.m.",
+      "meaning": "高 中",
+      "_page": 1
+    },
+    {
+      "word": "lycéen, ne",
+      "pos": "n.",
+      "meaning": "高 中 生",
+      "_page": 1
+    },
+    {
+      "word": "ma",
+      "pos": "adj.",
+      "meaning": "poss. 我 的",
+      "_page": 1
+    },
+    {
+      "word": "magnifique",
+      "pos": "adj.",
+      "meaning": "极 好 的 ; 宏伟 的",
+      "_page": 1
+    },
+    {
+      "word": "mais",
+      "pos": "conj.",
+      "meaning": "可 是 ， 但 是",
+      "_page": 1
+    },
+    {
+      "word": "mal",
+      "pos": "adj.",
+      "meaning": "坏 的",
+      "_page": 1
+    },
+    {
+      "word": "malade",
+      "pos": "adj.",
+      "meaning": "患 病 的",
+      "_page": 1
+    },
+    {
+      "word": "malgré",
+      "pos": "prép.",
+      "meaning": "尽管 ， 虽 然",
+      "_page": 1
+    },
+    {
+      "word": "mari",
+      "pos": "n.m.",
+      "meaning": "丈夫",
+      "_page": 1
+    },
+    {
+      "word": "mariage",
+      "pos": "n.m.",
+      "meaning": "结婚 ， 婚 礼",
+      "_page": 1
+    },
+    {
+      "word": "matin",
+      "pos": "n.m.",
+      "meaning": "早晨 ， 上 午 LA minute n.f. 分 ， 分 钟 L3",
+      "_page": 1
+    },
+    {
+      "word": "matinée",
+      "pos": "n.f.",
+      "meaning": "EF Lil moi pron.pers. 我 LI",
+      "_page": 1
+    },
+    {
+      "word": "médecin",
+      "pos": "n.m.",
+      "meaning": "医生 L5 moment n.m. 片刻 ， 一 会 儿 ; 时 刻 L7",
+      "_page": 1
+    },
+    {
+      "word": "mer",
+      "pos": "n.f.",
+      "meaning": "#3, L6 monsieur n.m. 先生 LI",
+      "_page": 1
+    },
+    {
+      "word": "merveilleux, se",
+      "pos": "adj.",
+      "meaning": "HA, & AAA  L7 mot n.m. id, 3; 话 L11",
+      "_page": 1
+    },
+    {
+      "word": "oh",
+      "pos": "interj.",
+      "meaning": "WE! 啊 ! IH!",
+      "_page": 1
+    },
+    {
+      "word": "oiseau",
+      "pos": "n.m.",
+      "meaning": "岛",
+      "_page": 1
+    },
+    {
+      "word": "ordinateur",
+      "pos": "n.m.",
+      "meaning": "计算 机",
+      "_page": 1
+    },
+    {
+      "word": "ou",
+      "pos": "conj.",
+      "meaning": "或 者",
+      "_page": 1
+    },
+    {
+      "word": "où",
+      "pos": "adv.",
+      "meaning": "interr. 在 …… 地 方",
+      "_page": 1
+    },
+    {
+      "word": "ouvrier, ère",
+      "pos": "n.",
+      "meaning": "工人",
+      "_page": 1
+    },
+    {
+      "word": "pardon",
+      "pos": "n.m.",
+      "meaning": "请 原谅 ， 对 不 起",
+      "_page": 1
+    },
+    {
+      "word": "parisien, ne",
+      "pos": "adj.",
+      "meaning": "巴黎 的",
+      "_page": 1
+    },
+    {
+      "word": "P-",
+      "pos": "n.",
+      "meaning": "巴黎 人",
+      "_page": 1
+    },
+    {
+      "word": "payer",
+      "pos": "v.t.",
+      "meaning": "支付 ， 缴 纳",
+      "_page": 1
+    },
+    {
+      "word": "pendant",
+      "pos": "prép.",
+      "meaning": "在 …… 期 间",
+      "_page": 1
+    },
+    {
+      "word": "petit, e",
+      "pos": "adj.",
+      "meaning": "年 幼 的 ; 小 的 ， 矮 小 的",
+      "_page": 1
+    },
+    {
+      "word": "peut-être",
+      "pos": "adv.",
+      "meaning": "可 能 ， 也 许",
+      "_page": 1
+    },
+    {
+      "word": "pied",
+      "pos": "n.m.",
+      "meaning": "脚",
+      "_page": 1
+    },
+    {
+      "word": "pleuvoir",
+      "pos": "v.",
+      "meaning": "impers. FF L6 n 第 一 个",
+      "_page": 1
+    },
+    {
+      "word": "poitrine",
+      "pos": "n.f.",
+      "meaning": "Kgè, HA Lil près adv. 近 ， 附 近",
+      "_page": 1
+    },
+    {
+      "word": "porte",
+      "pos": "n.",
+      "meaning": "f[] L8 prêt, e adj. 准备 好 的",
+      "_page": 1
+    },
+    {
+      "word": "poste",
+      "pos": "n.m.",
+      "meaning": "职位 ， 岗 位 A2) prochain, e adj. 下 一 个 ; 临近 的",
+      "_page": 1
+    },
+    {
+      "word": "que",
+      "pos": "pron.",
+      "meaning": "interr. 什么 L3 question m. 矿 问题",
+      "_page": 1
+    },
+    {
+      "word": "quel, le",
+      "pos": "adj.",
+      "meaning": "interr 什么 样 的 L2 qui pron. interr. 谁",
+      "_page": 1
+    },
+    {
+      "word": "ravioli",
+      "pos": "n.m.pl.",
+      "meaning": "饺子",
+      "_page": 1
+    },
+    {
+      "word": "région",
+      "pos": "n.f.",
+      "meaning": "地 区 ; 地 带",
+      "_page": 1
+    },
+    {
+      "word": "rendez-vous",
+      "pos": "n.m.",
+      "meaning": "约会",
+      "_page": 1
+    },
+    {
+      "word": "rouge",
+      "pos": "adj.",
+      "meaning": "红 的 ， 红 色 的",
+      "_page": 1
+    },
+    {
+      "word": "salaire",
+      "pos": "n.m.",
+      "meaning": "工资 ， 薪 金",
+      "_page": 1
+    },
+    {
+      "word": "santé",
+      "pos": "n.f.",
+      "meaning": "身体 ;健康",
+      "_page": 1
+    },
+    {
+      "word": "secret",
+      "pos": "n.m.",
+      "meaning": "秘密",
+      "_page": 1
+    },
+    {
+      "word": "secrétaire",
+      "pos": "n.",
+      "meaning": "秘书",
+      "_page": 1
+    },
+    {
+      "word": "sommet",
+      "pos": "n.m.",
+      "meaning": "顶 ; À",
+      "_page": 1
+    },
+    {
+      "word": "sûr, e",
+      "pos": "adj.",
+      "meaning": "确实 的 ， 确 信 的",
+      "_page": 1
+    },
+    {
+      "word": "surtout",
+      "pos": "adv.",
+      "meaning": "特别 ， 尤 其",
+      "_page": 1
+    },
+    {
+      "word": "taille",
+      "pos": "n.",
+      "meaning": "f 尺码， 尺寸 ; 身材",
+      "_page": 1
+    },
+    {
+      "word": "tard",
+      "pos": "adv.",
+      "meaning": "晚",
+      "_page": 1
+    },
+    {
+      "word": "téléphone",
+      "pos": "n.m.",
+      "meaning": "电话 ; 电话 机",
+      "_page": 1
+    },
+    {
+      "word": "thé",
+      "pos": "n.m.",
+      "meaning": "茶 ; 茶叶",
+      "_page": 1
+    },
+    {
+      "word": "toi",
+      "pos": "pron.",
+      "meaning": "pers. 你",
+      "_page": 1
+    },
+    {
+      "word": "toilette",
+      "pos": "n.f.",
+      "meaning": "梳洗 ， 打 扮",
+      "_page": 1
+    },
+    {
+      "word": "tousser",
+      "pos": "v.i.",
+      "meaning": "咳嗽",
+      "_page": 1
+    },
+    {
+      "word": "travail",
+      "pos": "n.m.",
+      "meaning": "工作 ; 劳动",
+      "_page": 1
+    },
+    {
+      "word": "unique",
+      "pos": "adj.",
+      "meaning": "唯一 的 L5",
+      "_page": 1
+    },
+    {
+      "word": "université",
+      "pos": "n.f.",
+      "meaning": "大 学",
+      "_page": 1
+    },
+    {
+      "word": "vélo",
+      "pos": "n.m.",
+      "meaning": "(à) 自行 车 L5",
+      "_page": 1
+    },
+    {
+      "word": "vendeur, se",
+      "pos": "n.",
+      "meaning": "售货员 L10",
+      "_page": 1
+    },
+    {
+      "word": "vent",
+      "pos": "n.m.",
+      "meaning": "风 L6",
+      "_page": 1
+    },
+    {
+      "word": "vert, e",
+      "pos": "adj.",
+      "meaning": "绿色 的 L6",
+      "_page": 1
+    },
+    {
+      "word": "vitesse",
+      "pos": "n.f.",
+      "meaning": "速度",
+      "_page": 1
+    },
+    {
+      "word": "voiture",
+      "pos": "n.",
+      "meaning": "f 汽车 ， 轿 车",
+      "_page": 1
+    },
+    {
+      "word": "vrai, e",
+      "pos": "adj.",
+      "meaning": "真实 的 ， 真 正 的",
+      "_page": 1
+    },
+    {
+      "word": "yaourt",
+      "pos": "n.m.",
+      "meaning": "酸奶 L7",
+      "_page": 1
+    }
+  ],
+  "grammar": [
+    {
+      "title": "I. le nom 名 词",
+      "content": [],
+      "examples": [
+        "Il. les pronoms personnels sujets 主语 人 称 代词",
+        "IT. le présent de l'indicatif 直 陈 式 现在 时"
+      ]
+    },
+    {
+      "title": "IV. le présent de l'indicatif des verbes du 1° groupe",
+      "content": [
+        "第 一 组 动词 的 直 陈 式 现在 时",
+        "[ae] [E] [&] [a]",
+        "en Ne muet Lace TABLE DES MATIÈRES",
+        "[wa] [wal [js] [sj3]",
+        "和 感叹 形容 词"
+      ],
+      "examples": [
+        "Quelle heure est-il ? 几 点 钟 了 ?",
+        "I. l'expression de l'heure 钟点 的 表达",
+        "Il. les prépositions « à » et < de » ri] “à” Al “de” 用 法",
+        "LEÇON 3 Demander son chemin 问 路 029",
+        "Où est l'avenue d'Italie ?意大利 街 在 哪里 ?",
+        "[a] 四 ]",
+        "|， la négation 否定 形式",
+        "Il. les phrases interrogatives 疑问 名",
+        "II. les adjectifs interrogatifs et exclamatifs 疑问 形容 词",
+        "Tu es libre demain ?你 明天 有 空 吗 ?",
+        "字母 e 的 读 法 总 结",
+        "|. les articles indéfinis et articles définis 不 定 冠 词 和 定",
+        "Il. l'omission des articles 冠 词 的 省 略"
+      ]
+    },
+    {
+      "title": "III. la formation des noms au pluriel 名 词 复数 的 构成",
+      "content": [
+        "COURS ÉLÉMENTAIRE"
+      ],
+      "examples": [
+        "LEÇON 4 Demander un avis 征求 意见 046",
+        "Vous êtes Fabien Dumas ?您 是 法 比 安 . 杜 马 ?",
+        "字母 c, cc, sc, 8, X 的 不 同 拼 读 方式",
+        "I. les articles contractés 缩合 冠 词",
+        "I. l'emploi des mots « oui, non, si » “oui, non, si” 的 用 法",
+        "Tu veux venir avec moi ?你 愿意 和 我 一 起 去 吗 ?",
+        "I. les adjectifs numéraux ordinaux 序数 词"
+      ]
+    },
+    {
+      "title": "Il. les éléments d’une phrase 句子 的 成 分",
+      "content": [],
+      "examples": [
+        "LEÇONS Famille 家 庭"
+      ]
+    },
+    {
+      "title": "I. le passé immédiat 最 近 过 去 时",
+      "content": [],
+      "examples": []
+    },
+    {
+      "title": "Il. le futur immédiat 最 近 将 来 时",
+      "content": [],
+      "examples": [
+        "III. les noms des États et les prépositions 国家 、 洲 的 名"
+      ]
+    },
+    {
+      "title": "IV. le bilan de la négation 否定 句 小 结",
+      "content": [],
+      "examples": []
+    },
+    {
+      "title": "V._ l'adjectif « tout » 形容词 “tout”",
+      "content": [],
+      "examples": [
+        "1. l'impératif des verbes pronominaux 代词 式 动词 的 命"
+      ]
+    },
+    {
+      "title": "Il. le passé composé des verbes pronominaux 代词 式 动",
+      "content": [
+        "词 的 复合 过 去 时"
+      ],
+      "examples": []
+    },
+    {
+      "title": "I. la phrase complexe 复合 名",
+      "content": [],
+      "examples": []
+    },
+    {
+      "title": "IV. le pronom relatif < qui ”关系 代词 “qui”",
+      "content": [],
+      "examples": []
+    },
+    {
+      "title": "le nom 名 词",
+      "content": [
+        "1. 法 语 的 名 词 有 阴 、 阳 性 之 分 。 表 示人 和 动物 的 名 词 按 自 然 性 别 区 分 ， 表 示 事 物 的 名 词 在 语",
+        "法 上 有 约定 俗 成 的 、 固 定 的 性 别 ， 如 :",
+        "un cinéma - des cinémas une rue — des rues",
+        "un professeur — des professeurs une fois — des fois",
+        "3. 法 语 的 名 词 分 为 普通 名 词 和 专 有 名 词 两 类 。",
+        "| 专 有 名 词 的 第 一 个 字母 要 大 写 。"
+      ],
+      "examples": [
+        "un professeur 教师 ( 阳性 ) une sœur 姐妹 ( 阴性 )",
+        "un cinéma 电影 (阳性 ) une voiture 汽 车 ( 阴性 )",
+        "2. 法 语 的 名 词 有 单数 和 复数 的 区 别 。 绝 大 多 数 情况 下 ， 在 单数 形式 后 加 “s” 构 成 其 复数 , 表",
+        "示 复 数 的 “s” 不 发 音 ， 有 些 名 词 单数 以 字母 s 结尾 ， 则 复数 形式 不 变 ， 如 :",
+        "RE sw www IST 了 inviter et demander l'heure",
+        "普通 名 词 ， 如 : un ingénieur une heure des écoles",
+        "专 有 名 词 ， 如 : Julie la Chine la France",
+        "les pronoms personnels sujets 主语 人 称 代词",
+        "第 一 人 称 | je",
+        "第 三 人 称 ‘il",
+        "[39] 我 nous [nu] 我 们",
+        "[ty] 你 vous [vu] 你们， 您",
+        "加 他 ， fils Hi] 他 们 ,它们",
+        "El 类, 宫 ‘elles el 。 她 们 ， 它 们 |"
+      ]
+    },
+    {
+      "title": "le présent de l'indicatif 直 陈 式 现在 时",
+      "content": [
+        "1. 表示 说 话 时 正在 发 生 的 动作 或 状态 。",
+        "2. 表示 客观 事实 和 普遍 真理 。"
+      ],
+      "examples": [
+        "On va au cinéma. 我 们 现在 去 看 电影 。",
+        "L'union fait la force. 团结 就 是 力量 。"
+      ]
+    },
+    {
+      "title": "le présent de l'indicatif des verbes du 1° groupe 第 一 组 动词 的 直 陈 式 现 在 时",
+      "content": [
+        "je présente",
+        "tu présentes",
+        "il présente",
+        "elle présente",
+        "nous présentons",
+        "vous présentez",
+        "ils présentent",
+        "elles présentent",
+        "| 2. 个 别 动词 因 读音 关系 ， 在 变 位 时 有 特殊 变化 ， 如 ;",
+        ": appeler — je m'appelle; répéter — je répète;",
+        "É commencer — nous commençons; manger — nous mangeons",
+        "3. 法 语 动词 分 为 三 组 ， 其 中 第 一 组 和 第 二 组 属于 规则 动词 〈 变 位 方法 有 规则 可 循 ) ， 第 三",
+        "| 组 属于 不 规则 动词 ( 变 位 方法 无 统一 规则 ， 但 有 一 定 的 规律 ) ， 它 们 的 变 位 方法 需要 分",
+        "i je suis [39-sui] nous sommes nu-som]",
+        "tu es [ty-s] vous êtes [vu-zet]",
+        "‘il est li-le] ils sont [il-s5]",
+        "Il est six heures.",
+        "Il est midi.",
+        "Il est six heures dix.",
+        "Il est trois heures vingt-cinq.",
+        "Il est cinq heures trente.",
+        "3. 在 火车 站 、 飞 机 场 、 电 视 台 等 场所 ， 通 常 采用 24 小 时 制 ， 不 用 “ 半 ”“ 刻 ”等 表达",
+        "COURS D'’INITIATION",
+        "1. 一 般 疑 问 句",
+        "接 + 其 他 成 分 有",
+        "2. 特殊 疑问 句",
+        "通常 情况 下 ， 疑 问 词 位 于 句 首 。",
+        "E qui : Qui est votre professeur ?",
+        "Qui est-ce ?",
+        "| que Que faites-vous ?",
+        "où Où est-elle ?",
+        "Où est-ce que vous habitez ?",
+        "comment Comment allez-vous ?",
+        "Comment vous appelez-vous ?",
+        "| quand Quand va-t-elle à l’école ?",
+        ": Quand est-ce qu’on va au cinéma ?",
+        "阳性 | 阴性 阳性 | 阴性",
+        "quel quelle quels quelles",
+        "Cos ee LEÇON E Demander son chemin",
+        "1. 疑问 形容 词 表 示 疑 问 ， 在 句 中 作 限 定语 或 表 语 。",
+        "2 感叹 形容 词 表示 和 赞赏、 厌恶、 愤怒 等 。 译 成 汉语 时 ， 视 不 同情 境 ， 可 用 “多 人 么 ” “多 ”",
+        ": : - Théo ne travaille-t-il pas ?",
+        "— Non, il ne travaille pas.",
+        "ADHDADNIENTETNONNDNIOONENNANE END ERODEE  EAEEHDRED PE EDRPELEIDORTOUE EX] Demander un avis",
+        "— Vous n'êtes pas professeurs ? |",
+        "si, FES UT ETES — Si, nous sommes professeurs.",
+        "È : - Ce n’est pas la place de la Bastille ?",
+        ". — Si, c’est la place de la Bastille"
+      ],
+      "examples": [
+        "以 er 结尾 的 动词 ( 除 aller 外 ) 为 第 一 组 动词 ， 其 直 陈 式 现在 时 的 变 位 规则 如 下 : 去 掉 动 词 词",
+        "尾 的 er， 按 对 应 的 人 称 依次 在 词 末 加 上 e，es，e，ons，ez，ent。",
+        "如 : présenter",
+        "LL 动词 第 三 人 称 复数 变 位 词 未 的 ent 不 发 音",
+        "CONJUGAISON 动词 变 位",
+        "L l'expression de l'heure 钟点 的 表达",
+        "使 用 无 人 称 名 型 “Hest… ”表示 钟点",
+        "Il est minuit (午夜 ).",
+        "LU 在 此 是 无 人 称 代词 ， 起 形式 主语 作用 。",
+        "2. 当 “demi” 位 于 名 词 前 时 ， 无 性 数 变化 ， 如 : une demi-heure 半 小 时 。 而 当 “demi”",
+        "位 于 名 词 后 时 ， 其 性 随 名词 变 ， 数 不 变 ， 如 : cinq heures et demie 五 点 半 ，midi et",
+        "demi 中 午 十 二 点 半 。",
+        "| 方式 ， 如 : Ilest quinze heures trente. 现 在 是 15 À 30 4}.",
+        "I. les prépositions « à > et « de ”介词 “à” #1] “de” 用 法",
+        "MT à 和 de 的 常见 用 法",
+        "1) a 引 出 时 间 状 语 或 地 点 状语 ， 如 :",
+        "Ma sœur va à l’école à sept heures. 我 妹妹 七 点 钟 去 学 校 。",
+        "Nous habitons a Marseille. 我 们 住 在 马赛 。",
+        "2) de 表示 所 属 关 系 ， 如 :",
+        "Test la voiture de Julie. 这 是 朱 者 的 汽车 。",
+        "La sœur de Martine ahuit ans. 玛 蒂 娜 的 妹妹 八 岁 。",
+        "IL la négation 否定 形式",
+        "“ne... pas” 表 示 否 定 ， 它 们 的 位 置 分 别 在 谓语 动词 前 后 ， 如 ;",
+        "Je ne suis pas Claire. 我 不 是 克莱尔 。",
+        "Emma ne va pas au cinéma. 艾 玛 不 去 电影 院",
+        "1. ne 在 以 元 音 和 哑 音 h 起 始 的 动词 前 要 省 音 ， 变 成 习 ， 如",
+        "Martin n’est pas français. 马丁 不 是 法 国人 。",
+        "Je n’habite pas à Paris. 我 不 住 在 巴黎 。",
+        ": 2. 在 通俗 语 中 ne 可 以 省 略 ， 如 : C'est pas grave. 没 天 系 。 不 严重 。",
+        "IL les phrases interrogatives 疑问 句",
+        ": 1) 陈述 句 ， 句 末 用 升 调 表示 疑问 。 Vous êtes professeur ? E",
+        "2) 短语 Est-ce que + 陈述 名 Est-ce que vous êtes professeur ?",
+        "| 3) 主 谓 倒 装 ， 谓 语 和 主语 人 称 代词 之 间 用 连 字符 连 | Est-il ingénieur ?",
+        "4) 名 词 主语 + 动词 + 与 主语 相应 的 代词 + 其 他 成 分 Votre frère est-il ingénieur ?",
+        "有 Qu'est-ce que vous mangez ?",
+        "IN. les adjectifs interrogatifs et exclamatifs 疑问 形容 词 和 感叹 形容 词",
+        "Quel est son nom ?他 (她 ) 叫 什 么 名 字 ?",
+        "Quelle heure est-il ? 几 点 钟 了 ?",
+        "Quels livres prenez-vous ? 您 要 拿 什 么 书 ?",
+        "Quelles sont ces voitures ? 这 是 些 什 么 车 ?",
+        "Quel beau temps! 多 么 好 的 天 气 !",
+        "Quelle belle ville ! 多 么 美丽 的 城市 !",
+        "Quel malheur ! 真 不 幸 啊 !",
+        "I. les articles contractés 缩合 冠 词",
+        "FH de 与 定 冠 词 lg，les 连用 时 ， 要 分 别 缩合 成 au，aux 和 du，des， 称 为 缩合 冠 词 。",
+        "1. 定 冠 词 la 以 及 省 文 形式 的 1 都 不 与 介词 缩合 ， 如 :",
+        "C'est l’école de la sœur de Sophie. 这 是 索 非 妹 妹 的 学 校 。",
+        "Ils sont toujours à l’heure. 他 们 总 是 非常 守 时 。",
+        "2. 缩合 冠 词 des 与 不 定 冠 词 des 词 形 一 样 ， 但 意义 不 同 ， 要 注意 区 别 ， 如 : le bureau",
+        "des professeurs ( 缩合 冠 词 ; Ce sont des revues. ( 不 定 冠 词 )",
+        "IL emploi des mots « oui, non, si » “oui, non, Si” 的 用 法",
+        "，oui， 用 于 对 肯定 疑问 名 的 肯定 回答 Rennes",
+        "É 一 — Oui, je st suis is Julie.",
+        ": 一 -Est- ce que Big est en retard ? ?",
+        "non， 用 于 对 肯定 或 否定 疑问 名 的 否定 回答 。 Non， il n’est pas en retard."
+      ]
+    }
+  ],
+  "lessons": {
+    "initiation": {
+      "lesson_num": "initiation",
+      "title": "",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "3": {
+      "lesson_num": "3",
+      "title": "Demander son chemin 问 路 029",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "6": {
+      "lesson_num": "6",
+      "title": "LEÇON 7",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "10": {
+      "lesson_num": "10",
+      "title": "Faire des achats 购物",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "11": {
+      "lesson_num": "11",
+      "title": "Voir le médecin 看 医生 154",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "1": {
+      "lesson_num": "1",
+      "title": "Saluer et présenter 问候 与 介绍 003",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "8": {
+      "lesson_num": "8",
+      "title": "Aller à l'école 去 上 学 102",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "4": {
+      "lesson_num": "4",
+      "title": "Saisons et temps",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "7": {
+      "lesson_num": "7",
+      "title": "Repas et aliments",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    },
+    "111": {
+      "lesson_num": "111",
+      "title": "",
+      "dialogue_a": [],
+      "dialogue_b": [],
+      "vocabulary_lines": [],
+      "grammar_raw": [],
+      "notes": []
+    }
+  }
+}
